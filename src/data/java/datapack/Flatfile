@@ -1,0 +1,26 @@
+k=hello its coming from flat file
+url=http://127.0.0.1/orangehrm-2.5.0.2/login.php
+username=selenium
+password=deva
+inputusxp=//input[@name=\"txtUserName\"]
+inputpasstxp=//input[@name='txtPassword']
+subxp=//input[@type='Submit']
+mouseover=//li[@id='pim']
+addclick=//span[text()='Add Employee']
+iframexp=//iframe[@name="rightMenu"]
+codexp=//input[@name="txtEmployeeId"]
+lnamexp=//input[@name="txtEmpLastName"]
+fnamexp=//input[@name="txtEmpFirstName"]
+midnamexp=//input[@name="txtEmpMiddleName"]
+nicnamexp=//input[@name="txtEmpNickName"]
+mschoosefile=//input[@id="photofile"]
+savexp=//input[@id="btnEdit"]
+backxp=//input[@class="backbutton"]
+
+editxp=//input[@class="editbutton"]
+edittextbox=//input[@class="formInputText"]
+editlasttextbox=//input[@id="txtEmpLastName"]
+editsavebutton=//input[@id="btnEditPers"]
+saveafterback=//input[@class="backbutton"]
+aalcheckdel=//input[@id="allCheck"]
+delall=//input[@value="Delete"]
